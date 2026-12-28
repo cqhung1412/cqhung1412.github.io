@@ -3,7 +3,7 @@
 [![App: Test](https://github.com/cqhung1412/chifanlema/actions/workflows/eas-test.yml/badge.svg)](https://github.com/cqhung1412/chifanlema/actions/workflows/eas-test.yml)
 [![App: Release](https://github.com/cqhung1412/chifanlema/actions/workflows/eas-release.yml/badge.svg)](https://github.com/cqhung1412/chifanlema/actions/workflows/eas-release.yml)
 
-A micro-learning mobile app that teaches Mandarin Chinese vocabulary through lock screen widgets and a TikTok-style word feed. Built with React Native (Expo SDK 54) and Supabase.
+A micro-learning mobile app that teaches Mandarin Chinese vocabulary through lock screen widgets and a vertical swipeable word feed. Built with React Native (Expo SDK 56) and Supabase.
 
 ## Features
 
@@ -19,7 +19,7 @@ A micro-learning mobile app that teaches Mandarin Chinese vocabulary through loc
 
 ## Tech Stack
 
-- **Frontend**: React Native (Expo SDK 54, new architecture), TypeScript, React Navigation v7
+- **Frontend**: React Native (Expo SDK 56, new architecture), TypeScript, React Navigation v7
 - **Backend**: Supabase (PostgreSQL 17, Auth, Edge Functions)
 - **State**: Zustand + Supabase JS client
 - **Animations**: react-native-reanimated 4.x

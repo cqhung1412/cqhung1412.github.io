@@ -2,7 +2,7 @@
 
 > The best app for learning Mandarin Chinese vocabulary.
 
-Chifanlema ("Have you eaten?") is a micro-learning app that teaches Mandarin Chinese vocabulary through a TikTok-style feed, AI-powered search, stroke order animations, and lock screen widgets. It covers 25,000+ words across HSK levels 1–6 and 77 topic categories, with bilingual definitions in English and Vietnamese.
+Chifanlema ("Have you eaten?") is a micro-learning app that teaches Mandarin Chinese vocabulary through a full-screen swipeable feed, AI-powered search, stroke order animations, and lock screen widgets. It covers 30,000+ words across HSK 1–6 & HSK 7–9 collections and 77 topic categories, with bilingual definitions in English and Vietnamese.
 
 ## Core Features
 

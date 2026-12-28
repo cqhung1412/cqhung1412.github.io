@@ -67,7 +67,7 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: May 15, 2026</p>
+    <p class="updated">Last updated: December 19, 2026</p>
 
     <p>Chifanlema ("we", "our", or "the app") is a Mandarin Chinese vocabulary learning app. This policy explains what data we collect, why, and how we protect it.</p>
 
@@ -79,22 +79,28 @@
       <li><strong>Learning activity</strong> — which vocabulary words you have seen, your selected HSK level, and daily word goal. This is used to personalize your word feed and avoid showing repeated words.</li>
       <li><strong>Search queries</strong> — when you use the in-app dictionary search, your query is sent to our server to return results. If the query requires AI assistance, it is processed by a third-party AI language model provider to generate explanations and word breakdowns. Search queries are processed in real time and are not stored by the AI provider.</li>
       <li><strong>Text-to-speech input</strong> — when you use the AI pronunciation feature, the Chinese text is sent to a third-party text-to-speech provider (SiliconFlow) to generate audio. The text is processed in real time; generated audio is cached on our servers to reduce repeated API calls but is not shared further.</li>
+      <li><strong>App usage and analytics events</strong> — we use Google Analytics for Firebase to collect pseudonymous app interaction events (such as app open, onboarding completion, vocabulary card swipes, home/lock screen widget setup, textbook scan completion without raw scanned text or images, and paywall views) together with basic device diagnostics and a pseudonymous Firebase App Instance ID.</li>
+      <li><strong>Install attribution data (Android)</strong> — on Android, we read the Google Play Install Referrer once upon first launch after installation to capture referral and campaign parameters (such as UTM source, medium, campaign, content, term, and Google Ads click identifiers such as gclid). This tells us which store listing, creator link, or campaign led to an install and does not include your name or email address.</li>
+      <li><strong>Purchase and subscription history</strong> — if you subscribe to Chifanlema Premium, purchase receipts, subscription status, and renewal events are processed to grant and maintain your entitlement and measure subscription conversions.</li>
       <li><strong>Ad identifiers</strong> — if you use the free (ad-supported) version, Google AdMob may collect your device advertising ID to serve personalized ads. You can opt out of personalized ads in your device settings.</li>
     </ul>
 
     <h2>2. How We Use Your Data</h2>
     <ul>
       <li><strong>Account management</strong> — to let you sign in, manage your profile, and sync progress across devices.</li>
-      <li><strong>App functionality</strong> — to deliver personalized vocabulary based on your level and learning history.</li>
+      <li><strong>App functionality</strong> — to deliver personalized vocabulary based on your level and learning history, and to manage premium entitlements.</li>
       <li><strong>Search</strong> — to process dictionary search requests in real time.</li>
+      <li><strong>Analytics and product improvement</strong> — to understand how features are used, measure onboarding and retention, and improve the learning experience.</li>
+      <li><strong>Advertising and campaign measurement</strong> — to display ads in the free tier and measure the effectiveness of organic links and marketing campaigns.</li>
     </ul>
 
     <h2>3. Data Sharing</h2>
-    <p>We do not sell or transfer your personal data to any third party for their own marketing purposes. Your data stays on our servers (hosted on <a href="https://supabase.com">Supabase</a>, with infrastructure on AWS in the Asia Pacific region).</p>
+    <p>We do not sell or transfer your personal data to any third party for their own marketing purposes. Your account and learning data stays on our servers (hosted on <a href="https://supabase.com">Supabase</a>, with infrastructure on AWS in the Asia Pacific region).</p>
     <p>We use the following third-party services that may process data on our behalf:</p>
     <ul>
+      <li><strong>Google Analytics for Firebase</strong> — collects pseudonymous app interaction events, a Firebase App Instance ID, and Android install referrer parameters (from Google Play Install Referrer) to measure app engagement and ad campaign conversions (including via linked Google Ads accounts). See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</li>
       <li><strong>Google AdMob</strong> — serves ads in the free version. May collect device identifiers and usage data for ad personalization. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
-      <li><strong>RevenueCat</strong> — manages premium subscriptions. Processes purchase receipts and subscription status. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+      <li><strong>RevenueCat</strong> — manages premium subscriptions. Processes purchase receipts and subscription status, and forwards subscription lifecycle events (such as purchases and renewals) to Google Analytics for Firebase using your pseudonymous Firebase App Instance ID for analytics and campaign measurement. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
       <li><strong>AI Language Model Provider</strong> — processes search queries to generate explanations when the local dictionary cannot answer your question. Queries are sent in real time and not stored by the provider.</li>
       <li><strong>SiliconFlow</strong> — generates AI text-to-speech audio for Chinese pronunciation. Only the Chinese text you request is sent; no personal identifiers are included in the request.</li>
     </ul>
@@ -104,12 +110,13 @@
     <p>All data is transmitted over HTTPS/TLS encryption. Your data is stored in a PostgreSQL database hosted on Supabase with row-level security policies. Passwords are never stored in plain text — authentication is handled by Supabase Auth using industry-standard hashing.</p>
 
     <h2>5. Data Retention</h2>
-    <p>We retain your data for as long as your account is active. If you delete your account, all associated data (profile, learning history, seen words) is permanently deleted within 48 hours.</p>
+    <p>We retain your account data for as long as your account is active. If you delete your account, all associated account data (profile, learning history, seen words) is permanently deleted within 48 hours. Pseudonymous analytics event data in Google Analytics for Firebase is retained according to Firebase's standard retention schedule and is not linked to your email address.</p>
 
     <h2>6. Your Rights</h2>
     <p>You can:</p>
     <ul>
       <li><strong>Delete your account</strong> and all associated data at any time via the Settings screen in the app or through our <a href="delete-account.html">account deletion page</a>.</li>
+      <li><strong>Opt out of personalized ads</strong> at any time through your device settings (Android: Settings &rarr; Google &rarr; Ads; iOS: Settings &rarr; Privacy &amp; Security &rarr; Tracking).</li>
       <li><strong>Request your data</strong> by contacting us at the email below.</li>
     </ul>
 
