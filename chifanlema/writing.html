@@ -636,8 +636,14 @@
 
       // --- CJK detection helper ---
       function isCJK(char) {
-        var code = char.charCodeAt(0);
-        return code >= 0x4E00 && code <= 0x9FFF;
+        var code = char.codePointAt(0);
+        if (code === undefined) return false;
+        return (
+          (code >= 0x4E00 && code <= 0x9FFF) ||
+          (code >= 0x3400 && code <= 0x4DBF) ||
+          (code >= 0xF900 && code <= 0xFAFF) ||
+          (code >= 0x20000 && code <= 0x2A6DF)
+        );
       }
 
       // --- Pinyin resolution per line ---
@@ -698,19 +704,24 @@
         // [C2 fix] Compute writer size ONCE before the loop
         var writerSize = getWriterSize();
 
-        var pinyinByLine = contentLines.map(function (line) {
+        var cleanedLines = contentLines.map(function (line) {
+          return line.replace(/\s+/g, '');
+        });
+
+        var pinyinByLine = cleanedLines.map(function (line) {
           return resolvePinyinForLine(line);
         });
 
-        contentLines.forEach(function (line, lineIndex) {
+        cleanedLines.forEach(function (line, lineIndex) {
           var linePinyin = pinyinByLine[lineIndex];
+          var chars = Array.from(line);
 
           // Each line gets its own row
           var lineRow = document.createElement('div');
           lineRow.className = 'line-row';
 
-          for (var i = 0; i < line.length; i++) {
-            var char = line[i];
+          for (var i = 0; i < chars.length; i++) {
+            var char = chars[i];
             // Skip whitespace only
             if (char.trim().length === 0) continue;
 
@@ -794,11 +805,15 @@
                   // [H2 fix] Track instance for cleanup
                   activeWriters.push(writer);
 
-                  // [C1 fix] Static by default — animate stroke order on click only
+                  // [C1 fix] Static by default — animate stroke order on click only (guarded against rapid clicks)
+                  var isAnimating = false;
                   box.addEventListener('click', function () {
+                    if (isAnimating) return;
+                    isAnimating = true;
                     writer.hideCharacter();
                     writer.animateCharacter({
                       onComplete: function () {
+                        isAnimating = false;
                         writer.showCharacter();
                       }
                     });
